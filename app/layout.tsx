@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "The Wedding of Rayhan & Nabila",
     description: "Undangan Pernikahan Online Rayhan Pratama & Nabila Syakira",
-    images: [{ url: "/images/thumbnail.jpg", width: 1200, height: 630 }],
+    images: [{ url: "https://cdn.serastory.com/shared-assets/82f86d1d09d9-cover-bg.jpg", width: 1200, height: 630 }],
   },
 };
 
